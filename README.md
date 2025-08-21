@@ -57,14 +57,14 @@ The storageservice package provides utilities for interacting with cloud storage
 1. Get the package
 
     ```golang
-    go get github.com/multi-cloud-sdk/cloudservices/storageservice
+    go get github.com/multi-cloud-sdk/storageservice
     ```
 
 2. Import package to file
 
     ```golang
-    import storageservice "github.com/multi-cloud-sdk/cloudservices/storageservice"
-    import config "github.com/multi-cloud-sdk/cloudservices/config"
+    import storageservice "github.com/multi-cloud-sdk/storageservice"
+    import config "github.com/multi-cloud-sdk/config"
     ```
 
 3. Use the required functions
@@ -122,14 +122,14 @@ The storageservice package provides utilities for interacting with cloud storage
 1. Get the package
 
     ```golang
-    go get github.com/multi-cloud-sdk/cloudservices/queueservice
+    go get github.com/multi-cloud-sdk/queueservice
     ```
 
 2. Import package to file
 
     ```golang
-    import queueservice "github.com/multi-cloud-sdk/cloudservices/queueservice"
-    import config "github.com/multi-cloud-sdk/cloudservices/config"
+    import queueservice "github.com/multi-cloud-sdk/queueservice"
+    import config "github.com/multi-cloud-sdk/config"
     ```
 
 3. Use the required functions
@@ -211,13 +211,13 @@ The bigqueryservice package provides utility for interacting with GCP BigQuery. 
 1. Get the package
 
     ```golang
-    go get github.com/multi-cloud-sdk/cloudservices/bigqueryservice
+    go get github.com/multi-cloud-sdk/bigqueryservice
     ```
 
 2. Import package to file
 
     ```golang
-    import bigqueryservice "github.com/multi-cloud-sdk/cloudservices/bigqueryservice"
+    import bigqueryservice "github.com/multi-cloud-sdk/bigqueryservice"
     ```
 
 3. Use the required functions

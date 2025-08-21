@@ -4,7 +4,7 @@ import (
 	"strings"
 
 	"github.com/mitchellh/mapstructure"
-	"github.com/multi-cloud-sdk/cloudservices/errors"
+	"github.com/multi-cloud-sdk/errors"
 	"github.com/spf13/viper"
 	"go.uber.org/zap"
 )
