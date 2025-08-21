@@ -1,4 +1,4 @@
-module gitlab.com/bobble-public/backend/go-utils
+module github.com/multi-cloud-sdk
 
 go 1.18
 

@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 
 	"cloud.google.com/go/bigquery"
-	"gitlab.com/bobble-public/backend/go-utils/cloudservices/config"
+	"github.com/multi-cloud-sdk/cloudservices/config"
 	"go.uber.org/zap"
 	"gocloud.dev/gcp"
 	"golang.org/x/oauth2/google"
